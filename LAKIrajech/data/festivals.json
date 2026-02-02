@@ -1,0 +1,292 @@
+[
+    {
+        "id": "makar-sankranti",
+        "name": "Makar Sankranti",
+        "month": "January",
+        "state": "Gujarat/National",
+        "category": "Cultural",
+        "requiresTickets": false,
+        "description": "The Kite Festival marking the end of winter, where skies are filled with colorful kites.",
+        "significance": "Celebrates the sun's transition into Capricorn and the harvest season",
+        "bestPlaces": [
+            "Ahmedabad",
+            "Jaipur",
+            "Mumbai"
+        ],
+        "duration": "1-2 days",
+        "image": "https://images.unsplash.com/photo-1579781354199-56d6a505b8f6?w=800",
+        "rating": 4.8,
+        "reviews": 420,
+        "highlights": [
+            "Kite Flying",
+            "Sesame Sweets",
+            "Rooftop Parties",
+            "Sun Worship"
+        ]
+    },
+    {
+        "id": "goa-carnival",
+        "name": "Goa Carnival",
+        "month": "February",
+        "state": "Goa",
+        "category": "Cultural",
+        "requiresTickets": false,
+        "description": "A vibrant pre-Lenten carnival featuring colorful parades, floats, music, and dance.",
+        "significance": "A legacy of Portuguese rule celebrating culture, food, and fun before Lent",
+        "bestPlaces": [
+            "Panaji",
+            "Margao",
+            "Vasco"
+        ],
+        "duration": "4 days",
+        "image": "https://images.unsplash.com/photo-1560840067-ddcaeb7831d2?w=800",
+        "rating": 4.7,
+        "reviews": 380,
+        "highlights": [
+            "King Momo Parade",
+            "Street Parties",
+            "Live Music",
+            "Fancy Dress"
+        ]
+    },
+    {
+        "id": "holi-mathura",
+        "name": "Holi (Lathmar)",
+        "month": "March",
+        "state": "Uttar Pradesh",
+        "category": "Religious",
+        "requiresTickets": false,
+        "description": "The world-famous festival of colors celebrating the divine love of Radha and Krishna.",
+        "significance": "Victory of good over evil and the arrival of spring",
+        "bestPlaces": [
+            "Mathura",
+            "Vrindavan",
+            "Barsana"
+        ],
+        "duration": "1 week",
+        "image": "https://images.unsplash.com/photo-1583248369069-9d91f1640fe2?w=800",
+        "rating": 4.9,
+        "reviews": 850,
+        "highlights": [
+            "Lathmar Holi",
+            "Colors",
+            "Thandai",
+            "Temple Rituals"
+        ]
+    },
+    {
+        "id": "bihu",
+        "name": "Rongali Bihu",
+        "month": "April",
+        "state": "Assam",
+        "category": "Cultural",
+        "requiresTickets": false,
+        "description": "Assam's most important festival celebrating the Assamese New Year with traditional dance.",
+        "significance": "Marks the beginning of the agricultural season",
+        "bestPlaces": [
+            "Guwahati",
+            "Sivasagar",
+            "Tezpur"
+        ],
+        "duration": "7 days",
+        "image": "https://images.unsplash.com/photo-1582562124811-c09040d0a901?w=800",
+        "rating": 4.7,
+        "reviews": 310,
+        "highlights": [
+            "Bihu Dance",
+            "Pitha (Cakes)",
+            "Traditional Music",
+            "Buffalo Fights"
+        ]
+    },
+    {
+        "id": "moatsu",
+        "name": "Moatsu Festival",
+        "month": "May",
+        "state": "Nagaland",
+        "category": "Cultural",
+        "requiresTickets": false,
+        "description": "A harvest festival of the Ao Naga tribe aimed at community bonding and merry-making.",
+        "significance": "Invoking blessings for a bountiful harvest after sowing",
+        "bestPlaces": [
+            "Mokokchung",
+            "Chuchuyimlang"
+        ],
+        "duration": "3 days",
+        "image": "https://images.unsplash.com/photo-1605636070621-65c27636e063?w=800",
+        "rating": 4.6,
+        "reviews": 150,
+        "highlights": [
+            "Warrior Dances",
+            "Folk Songs",
+            "Community Feasts",
+            "Traditional Dress"
+        ]
+    },
+    {
+        "id": "hemis",
+        "name": "Hemis Festival",
+        "month": "June",
+        "state": "Ladakh",
+        "category": "Religious",
+        "requiresTickets": false,
+        "description": "A colorful Buddhist festival held at Hemis Monastery with masked Cham dances.",
+        "significance": "Celebrating the birth anniversary of Guru Padmasambhava",
+        "bestPlaces": [
+            "Hemis Monastery",
+            "Leh"
+        ],
+        "duration": "2 days",
+        "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=800",
+        "rating": 4.8,
+        "reviews": 290,
+        "highlights": [
+            "Masked Dance",
+            "Monastery Views",
+            "Thangka Display",
+            "Buddhist Culture"
+        ]
+    },
+    {
+        "id": "rath-yatra",
+        "name": "Rath Yatra",
+        "month": "July",
+        "state": "Odisha",
+        "category": "Religious",
+        "requiresTickets": false,
+        "description": "The grand chariot procession of Lord Jagannath, one of the biggest religious gatherings.",
+        "significance": "Commemorating Lord Jagannath's annual visit to Gundicha Temple",
+        "bestPlaces": [
+            "Puri"
+        ],
+        "duration": "9 days",
+        "image": "https://images.unsplash.com/photo-1628062194682-1c2541a7d188?w=800",
+        "rating": 4.9,
+        "reviews": 600,
+        "highlights": [
+            "Giant Chariots",
+            "Sea of Devotees",
+            "Temple Rituals",
+            "Prasad"
+        ]
+    },
+    {
+        "id": "onam",
+        "name": "Onam",
+        "month": "August",
+        "state": "Kerala",
+        "category": "Cultural",
+        "requiresTickets": false,
+        "description": "The biggest harvest festival of Kerala featuring boat races and flower carpets.",
+        "significance": "Homecoming of the legendary King Mahabali",
+        "bestPlaces": [
+            "Alappuzha",
+            "Kochi",
+            "Trivandrum"
+        ],
+        "duration": "10 days",
+        "image": "https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?w=800",
+        "rating": 4.9,
+        "reviews": 550,
+        "highlights": [
+            "Snake Boat Race",
+            "Pookalam",
+            "Onam Sadya",
+            "Tiger Dance"
+        ]
+    },
+    {
+        "id": "ziro",
+        "name": "Ziro Festival of Music",
+        "month": "September",
+        "state": "Arunachal Pradesh",
+        "category": "Modern/Music",
+        "requiresTickets": true,
+        "ticketPrice": "3000-5000",
+        "description": "India's coolest outdoor indie music festival set in the lush Ziro Valley.",
+        "significance": "Promoting independent music and eco-tourism",
+        "bestPlaces": [
+            "Ziro Valley"
+        ],
+        "duration": "4 days",
+        "image": "https://images.unsplash.com/photo-1470229722913-7ea56488b924?w=800",
+        "rating": 4.9,
+        "reviews": 410,
+        "highlights": [
+            "Indie Bands",
+            "Rice Beer",
+            "Camping",
+            "Apatani Culture"
+        ]
+    },
+    {
+        "id": "durga-puja",
+        "name": "Durga Puja",
+        "month": "October",
+        "state": "West Bengal",
+        "category": "Religious",
+        "requiresTickets": false,
+        "description": "A grand celebration of Goddess Durga with artistic pandals and street food.",
+        "significance": "Victory of Goddess Durga over demon Mahishasura",
+        "bestPlaces": [
+            "Kolkata"
+        ],
+        "duration": "5 days",
+        "image": "https://images.unsplash.com/photo-1570158659223-2895f32a265b?w=800",
+        "rating": 5.0,
+        "reviews": 900,
+        "highlights": [
+            "Pandal Hopping",
+            "Dhaak Drums",
+            "Sindoor Khela",
+            "Street Food"
+        ]
+    },
+    {
+        "id": "pushkar",
+        "name": "Pushkar Camel Fair",
+        "month": "November",
+        "state": "Rajasthan",
+        "category": "Cultural",
+        "requiresTickets": false,
+        "description": "A unique gathering of camels, horses, and livestock traders with a holy twist.",
+        "significance": "Cultural trade fair and religious pilgrimage",
+        "bestPlaces": [
+            "Pushkar"
+        ],
+        "duration": "7 days",
+        "image": "https://images.unsplash.com/photo-1574083220136-5603f7bec38c?w=800",
+        "rating": 4.7,
+        "reviews": 530,
+        "highlights": [
+            "Camel Trading",
+            "Hot Air Balloons",
+            "Desert Camping",
+            "Holy Dip"
+        ]
+    },
+    {
+        "id": "hornbill",
+        "name": "Hornbill Festival",
+        "month": "December",
+        "state": "Nagaland",
+        "category": "Cultural",
+        "requiresTickets": true,
+        "ticketPrice": "500-1000",
+        "description": "The 'Festival of Festivals' showcasing the rich tribal heritage of Nagaland.",
+        "significance": "Inter-tribal interaction and cultural preservation",
+        "bestPlaces": [
+            "Kisama Heritage Village"
+        ],
+        "duration": "10 days",
+        "image": "https://images.unsplash.com/photo-1605636070621-65c27636e063?w=800",
+        "rating": 4.9,
+        "reviews": 600,
+        "highlights": [
+            "Tribal Dance",
+            "Naga Food",
+            "Night Market",
+            "Traditional Games"
+        ]
+    }
+]

@@ -1,0 +1,302 @@
+[
+    {
+        "id": "tawang-homestay",
+        "name": "Mountain View Homestay",
+        "category": "Homestay",
+        "location": "Tawang, Arunachal Pradesh",
+        "priceRange": "1500-2500",
+        "rating": 4.8,
+        "reviews": 87,
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+        "amenities": [
+            "Wi-Fi",
+            "Breakfast",
+            "Mountain Views",
+            "Local Cuisine",
+            "Parking"
+        ],
+        "description": "Traditional homestay offering authentic Monpa culture experience with stunning monastery views.",
+        "approved": true,
+        "ownerName": "Tsering Dorji"
+    },
+    {
+        "id": "gokarna-beach-resort",
+        "name": "Om Beach Paradise Resort",
+        "category": "Resort",
+        "location": "Gokarna, Karnataka",
+        "priceRange": "3000-5000",
+        "rating": 4.6,
+        "reviews": 234,
+        "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800",
+        "amenities": [
+            "Beach Access",
+            "Swimming Pool",
+            "Restaurant",
+            "Yoga Sessions",
+            "Wi-Fi"
+        ],
+        "description": "Beachfront resort offering tranquil stays with direct access to Om Beach and yoga retreats.",
+        "approved": true,
+        "ownerName": "Ramesh Kumar"
+    },
+    {
+        "id": "spiti-guesthouse",
+        "name": "Himalayan Heights Guesthouse",
+        "category": "Budget Hotel",
+        "location": "Kaza, Spiti Valley",
+        "priceRange": "800-1500",
+        "rating": 4.7,
+        "reviews": 156,
+        "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+        "amenities": [
+            "Heating",
+            "Hot Water",
+            "Café",
+            "Mountain Views",
+            "Travel Desk"
+        ],
+        "description": "Cozy guesthouse in the heart of Spiti, perfect base for monastery visits and treks.",
+        "approved": true,
+        "ownerName": "Tenzin Norbu"
+    },
+    {
+        "id": "majuli-heritage",
+        "name": "River Island Heritage Stay",
+        "category": "Homestay",
+        "location": "Majuli, Assam",
+        "priceRange": "1200-2000",
+        "rating": 4.5,
+        "reviews": 98,
+        "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+        "amenities": [
+            "Cultural Programs",
+            "River Views",
+            "Local Cuisine",
+            "Bicycle Rental",
+            "Boat Tours"
+        ],
+        "description": "Experience island life with traditional Assamese hospitality and cultural immersions.",
+        "approved": true,
+        "ownerName": "Bhupen Hazarika"
+    },
+    {
+        "id": "chopta-resort",
+        "name": "Alpine Meadows Resort",
+        "category": "Resort",
+        "location": "Chopta, Uttarakhand",
+        "priceRange": "2500-4000",
+        "rating": 4.8,
+        "reviews": 187,
+        "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "amenities": [
+            "Restaurant",
+            "Bonfire",
+            "Trekking Guide",
+            "Parking",
+            "Hot Water"
+        ],
+        "description": "Premium resort amidst alpine meadows, ideal for Tungnath and Chandrashila treks.",
+        "approved": true,
+        "ownerName": "Vikram Singh"
+    },
+    {
+        "id": "ziro-cottage",
+        "name": "Pine Valley Cottage",
+        "category": "Homestay",
+        "location": "Ziro Valley, Arunachal Pradesh",
+        "priceRange": "1800-3000",
+        "rating": 4.9,
+        "reviews": 142,
+        "image": "https://images.unsplash.com/photo-1568495248636-6432b97bd949?w=800",
+        "amenities": [
+            "Organic Garden",
+            "Local Cuisine",
+            "Rice Field Views",
+            "Cultural Tours",
+            "Parking"
+        ],
+        "description": "Charming cottage offering Apatani tribal experience with rice field panoramas.",
+        "approved": true,
+        "ownerName": "Hage Koli"
+    },
+    {
+        "id": "gandikota-camp",
+        "name": "Canyon View Camping",
+        "category": "Budget Hotel",
+        "location": "Gandikota, Andhra Pradesh",
+        "priceRange": "1000-1800",
+        "rating": 4.4,
+        "reviews": 213,
+        "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800",
+        "amenities": [
+            "Camping Tents",
+            "Bonfire",
+            "Stargazing",
+            "Canyon Views",
+            "Food Service"
+        ],
+        "description": "Unique camping experience on the edge of India's Grand Canyon with starlit nights.",
+        "approved": true,
+        "ownerName": "Prasad Reddy"
+    },
+    {
+        "id": "khajjiar-hotel",
+        "name": "Switzerland Retreat Hotel",
+        "category": "Resort",
+        "location": "Khajjiar, Himachal Pradesh",
+        "priceRange": "3500-6000",
+        "rating": 4.6,
+        "reviews": 267,
+        "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "amenities": [
+            "Restaurant",
+            "Indoor Games",
+            "Meadow Views",
+            "Wi-Fi",
+            "Parking"
+        ],
+        "description": "Luxury hotel overlooking the Mini Switzerland meadows with modern amenities.",
+        "approved": true,
+        "ownerName": "Rajiv Sharma"
+    },
+    {
+        "id": "mandu-heritage",
+        "name": "Fort View Heritage Hotel",
+        "category": "Budget Hotel",
+        "location": "Mandu, Madhya Pradesh",
+        "priceRange": "1500-2500",
+        "rating": 4.5,
+        "reviews": 176,
+        "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+        "amenities": [
+            "Heritage Building",
+            "Restaurant",
+            "Fort Views",
+            "Wi-Fi",
+            "Guided Tours"
+        ],
+        "description": "Stay in a heritage building with views of Mandu's magnificent monuments.",
+        "approved": true,
+        "ownerName": "Anil Patel"
+    },
+    {
+        "id": "sandakphu-lodge",
+        "name": "Peak View Trekkers Lodge",
+        "category": "Budget Hotel",
+        "location": "Sandakphu, West Bengal",
+        "priceRange": "1000-1800",
+        "rating": 4.7,
+        "reviews": 134,
+        "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800",
+        "amenities": [
+            "Dormitory",
+            "Hot Meals",
+            "Mountain Views",
+            "Heating",
+            "Trekking Info"
+        ],
+        "description": "Rustic lodge at high altitude offering warm hospitality and four-peak views.",
+        "approved": true,
+        "ownerName": "Dorje Sherpa"
+    },
+    {
+        "id": "gurez-cottage",
+        "name": "Kashmir Valley Cottage",
+        "category": "Homestay",
+        "location": "Gurez Valley, J&K",
+        "priceRange": "2000-3500",
+        "rating": 4.8,
+        "reviews": 89,
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+        "amenities": [
+            "River Views",
+            "Local Cuisine",
+            "Wood Heating",
+            "Cultural Experience",
+            "Parking"
+        ],
+        "description": "Remote homestay offering pristine valley views and Dard-Shin cultural experiences.",
+        "approved": true,
+        "ownerName": "Gulzar Ahmed"
+    },
+    {
+        "id": "chettinad-mansion",
+        "name": "Heritage Chettinad Mansion",
+        "category": "Resort",
+        "location": "Karaikudi, Tamil Nadu",
+        "priceRange": "4000-7000",
+        "rating": 4.9,
+        "reviews": 198,
+        "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800",
+        "amenities": [
+            "Heritage Architecture",
+            "Swimming Pool",
+            "Authentic Cuisine",
+            "Cultural Programs",
+            "Wi-Fi"
+        ],
+        "description": "Restored 19th-century mansion offering royal Chettinad experience with modern comforts.",
+        "approved": true,
+        "ownerName": "Muthu Chettiar"
+    },
+    {
+        "id": "tirthan-riverside",
+        "name": "Riverside Eco Retreat",
+        "category": "Homestay",
+        "location": "Tirthan Valley, Himachal Pradesh",
+        "priceRange": "2200-3800",
+        "rating": 4.7,
+        "reviews": 167,
+        "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+        "amenities": [
+            "River Views",
+            "Trout Fishing",
+            "Organic Food",
+            "Nature Walks",
+            "Bonfire"
+        ],
+        "description": "Eco-friendly retreat beside crystal-clear Tirthan river, perfect for nature lovers.",
+        "approved": true,
+        "ownerName": "Manish Thakur"
+    },
+    {
+        "id": "dzukou-camp",
+        "name": "Valley of Flowers Camp",
+        "category": "Budget Hotel",
+        "location": "Dzukou Valley, Nagaland",
+        "priceRange": "1200-2000",
+        "rating": 4.6,
+        "reviews": 112,
+        "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800",
+        "amenities": [
+            "Camping",
+            "Basic Meals",
+            "Valley Views",
+            "Trekking Routes",
+            "Guides"
+        ],
+        "description": "Basic camping facilities in the stunning Valley of Flowers for adventurous souls.",
+        "approved": true,
+        "ownerName": "Neiphiu Rio"
+    },
+    {
+        "id": "dhanushkodi-beach",
+        "name": "Ghost Town Beach Stay",
+        "category": "Budget Hotel",
+        "location": "Dhanushkodi, Tamil Nadu",
+        "priceRange": "900-1600",
+        "rating": 4.3,
+        "reviews": 145,
+        "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800",
+        "amenities": [
+            "Beach Access",
+            "Basic Amenities",
+            "Seafood",
+            "Bike Rental",
+            "Sunrise Views"
+        ],
+        "description": "Simple beachside accommodation near the ghost town with spectacular ocean views.",
+        "approved": true,
+        "ownerName": "Kannan Pillai"
+    }
+]
